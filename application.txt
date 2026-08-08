@@ -1,2 +1,3 @@
 Hi, this is devops class
 its evening class
+Git is clone
